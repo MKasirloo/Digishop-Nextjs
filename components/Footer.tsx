@@ -1,4 +1,5 @@
-import { HeartIcon, ChevronUpIcon } from "../app/assets/icons";
+import { HeartIcon, ChevronUpIcon } from "../app/assets/icons"
+import Link from 'next/link'
 
 export default function Footer() {
   return (
@@ -126,14 +127,14 @@ export default function Footer() {
             <span>ساخته شده با</span>
             <HeartIcon className="text-red-500 fill-red-500 -translate-y-1" />
             <span>توسط</span>
-            <a
+            <Link
               href="https://www.linkedin.com/in/mohammad-hossein-kasirloo-8a38912aa/"
               target="_blank"
               rel="noreferrer"
               className="font-bold text-violet-300 transition hover:text-white"
             >
               MKasirloo
-            </a>
+            </Link>
           </p>
 
           <p className="text-xs text-white/40">

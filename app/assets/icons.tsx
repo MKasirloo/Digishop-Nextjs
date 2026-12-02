@@ -488,7 +488,7 @@ export function TomanIcon({ width = 20, className }: { className?: string, width
   return (
     <div
       style={{ width: `${width}px` }}
-      className={className}
+      className={`${className} dark:invert`}
     >
       <img
         src="/images/icons/Toman.png"

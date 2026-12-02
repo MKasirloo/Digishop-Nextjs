@@ -186,7 +186,7 @@ export default function Payment() {
 
               {paymentMethod === "wallet" && (
                 <div className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm leading-6 text-amber-800">
-                  موجودی کیف پولت برای پرداخت کامل این سفارش کافی نیست.
+                  موجودی کیف پول شما برای پرداخت کامل این سفارش کافی نیست.
                 </div>
               )}
             </section>
@@ -257,7 +257,7 @@ export default function Payment() {
               <div className="flex items-center justify-between gap-3 text-sm text-(--text-secondary)">
                 <span>هزینه کالاها</span>
                 <span className="flex shrink-0 items-center gap-1">
-                  {productsPrice.toLocaleString()}
+                  {productsPrice.toLocaleString("fa-IR")}
                   <TomanThinIcon className="h-4 w-4" />
                 </span>
               </div>
@@ -265,7 +265,7 @@ export default function Payment() {
               <div className="flex items-center justify-between gap-3 text-sm text-(--text-secondary)">
                 <span>هزینه ارسال</span>
                 <span className="flex shrink-0 items-center gap-1">
-                  {shippingPrice.toLocaleString("en-US")}
+                  {shippingPrice.toLocaleString("fa-IR")}
                   <TomanThinIcon className="h-4 w-4" />
                 </span>
               </div>
@@ -277,7 +277,7 @@ export default function Payment() {
                     تخفیف
                   </span>
                   <span className="flex shrink-0 items-center gap-1">
-                    {discountAmount.toLocaleString("en-US")}
+                    {discountAmount.toLocaleString("fa-IR")}
                     <TomanThinIcon className="h-4 w-4" />
                   </span>
                 </div>
@@ -293,7 +293,7 @@ export default function Payment() {
                 </span>
 
                 <span className="flex shrink-0 items-center gap-1 font-bold text-(--text-natural)">
-                  {totalPrice.toLocaleString()}
+                  {totalPrice.toLocaleString("fa-IR")}
                   <TomanIcon className="h-5 w-5" />
                 </span>
               </div>

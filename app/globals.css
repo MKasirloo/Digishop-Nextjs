@@ -388,6 +388,25 @@ details summary::marker {
   box-shadow: 0 1px 4px 1px #00000050;
 }
 
+html {
+  scrollbar-width: auto;
+  scrollbar-color: #4d00ff #efefef;
+}
+
+html::-webkit-scrollbar {
+  width: 12px !important;
+}
+
+html::-webkit-scrollbar-track {
+  background: #e5e5e5 !important;
+}
+
+html::-webkit-scrollbar-thumb {
+  background-color: #4d00ff !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+}
+
 @media screen and (max-width: 768px) {
   .swiper-button-next,
   .swiper-button-prev {
